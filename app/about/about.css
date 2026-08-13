@@ -1,0 +1,46 @@
+.about-hero{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #f3e8ff;
+    height: 81.5vh;
+}
+.left-about-hero{
+    width: 50vw;
+   
+}
+.right-about-hero{
+    width: 50vw;
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    
+}
+.about-heading{
+    text-decoration: underline;
+    display:  inline-flex;
+     justify-content: center ;
+    /* align-items: top; */
+}
+h2{
+    display:  inline-flex;
+    justify-content: center;
+    /* align-items: top; */
+    color: blue;
+}
+.about-para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20vw;
+    text-align: center;
+    font-weight: 900;
+    font-size:larger;
+    line-height: 1.7;
+    position: relative;
+    left: 190px;
+}
+img{
+    width: 40vw;
+    height: 70vh;
+}

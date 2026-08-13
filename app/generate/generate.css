@@ -1,0 +1,35 @@
+.generate-hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f3e8ff;
+    padding: 20px 0;
+    height: 75vh;
+}
+.input{
+    display: flex;
+    flex-direction: column;
+    padding:20px 0 ;
+    justify-content: center;
+    align-items: center;
+    
+}
+input{
+    width: 30vw;
+    height: 4vh;
+    margin: 10px;
+    border-radius: 7px;
+    color: black;
+    font-weight: bolder;
+  
+}
+.generate-button{
+    display: flex;
+    justify-content: center;
+    width: 10vw;
+    height: 5vh;
+    color: white;
+    background-color: rgb(70, 70, 235);
+   
+}

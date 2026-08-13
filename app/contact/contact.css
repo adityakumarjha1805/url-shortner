@@ -1,0 +1,30 @@
+.contact-hero{
+    background-color: #f3e8ff;
+    display: flex;
+    justify-content: space-between;
+    height: 81.5vh;
+}
+.contact-image{
+    height: 60vh;
+
+}
+.left-contact-hero{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+    height: 60vh;
+    padding: 0 120px;
+
+}
+.info{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    font-size: medium;
+    font-weight: bolder;
+}
+.email{
+    padding: 10px 0;
+}

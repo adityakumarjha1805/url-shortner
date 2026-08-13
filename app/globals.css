@@ -1,0 +1,32 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f3e8ff;
+    height: 81.5vh;
+    
+}
+.left-hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.head-para{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.return-button{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+.return-link{
+    padding: 0 10px;
+}
+.return-button2{
+    background-color: rgb(70, 70, 235);
+    color: white;
+}
